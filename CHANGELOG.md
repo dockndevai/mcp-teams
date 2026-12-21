@@ -27,6 +27,16 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `npm audit --omit=dev --audit-level=moderate` and `npm audit --audit-level=high` both report 0
   vulnerabilities.
 
+### Maintenance — 2026-12-21
+- Weekly dependency/security maintenance: `npm audit --omit=dev --audit-level=moderate` and `npm audit
+  --audit-level=high` both reported 0 vulnerabilities before and after; no fixes needed.
+- Bumped `@modelcontextprotocol/sdk` 1.32.2 → 1.32.3 and `typescript` 7.0.2 → 7.1.2 (both in-range
+  patch bumps within their existing `^` ranges; lockfile-only, no `package.json` change needed).
+- No open Dependabot PRs. GitHub Actions workflows already pin `actions/checkout`/`actions/setup-node`
+  at `v7`, `codeql-action` at `v4`, `gitleaks-action` at `v3` and `action-gh-release` at `v3` — no
+  change needed.
+- No major-version bumps available in range; nothing left for a human on this pass.
+
 ## [0.3.1] - 2026-11-23
 
 ### Maintenance
